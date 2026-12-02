@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T17:29:27.517380+00:00",
-  "revision": "9e076b576c8be7f4e606",
+  "generatedAt": "2026-12-02T05:31:40.292954+00:00",
+  "revision": "7dd13c68a1b5d6ec9792",
   "tools": {
     "windows11": {
       "name": "Windows 11 ISO",
       "source": "https://www.microsoft.com/en-us/software-download/windows11",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -14,7 +14,7 @@
     "hirens": {
       "name": "Hiren's BootCD PE",
       "source": "https://www.hirensbootcd.org/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -22,7 +22,7 @@
     "systemrescue": {
       "name": "SystemRescue",
       "source": "https://www.system-rescue.org/Download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -30,7 +30,7 @@
     "gparted": {
       "name": "GParted Live",
       "source": "https://gparted.org/download.php",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "gparted-live-1.8.1-6-amd64.iso",
@@ -41,7 +41,7 @@
           "architecture": "x64",
           "digest": null,
           "redirectHosts": [
-            "phoenixnap.dl.sourceforge.net"
+            "gigenet.dl.sourceforge.net"
           ]
         }
       ],
@@ -100,12 +100,12 @@
           "gparted-live-1.8.1-6-amd64.iso"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "ubuntu": {
       "name": "Ubuntu Live",
       "source": "https://ubuntu.com/download/desktop",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -113,7 +113,7 @@
     "rescuezilla": {
       "name": "Rescuezilla",
       "source": "https://rescuezilla.com/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "422024942",
@@ -247,12 +247,12 @@
           "422024942"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "clonezilla": {
       "name": "Clonezilla Live",
       "source": "https://clonezilla.org/downloads.php",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "clonezilla-live-3.3.5-3-amd64.iso",
@@ -263,7 +263,7 @@
           "architecture": "x64",
           "digest": null,
           "redirectHosts": [
-            "netactuate.dl.sourceforge.net"
+            "cytranet-dal.dl.sourceforge.net"
           ]
         }
       ],
@@ -322,12 +322,12 @@
           "clonezilla-live-3.3.5-3-amd64.iso"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "kaspersky": {
       "name": "Kaspersky Rescue Disk",
       "source": "https://www.kaspersky.com/downloads/free-rescue-disk",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -335,7 +335,7 @@
     "memtest": {
       "name": "MemTest86+",
       "source": "https://memtest.org/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -343,7 +343,7 @@
     "passmark": {
       "name": "PassMark MemTest86",
       "source": "https://www.memtest86.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -351,7 +351,7 @@
     "winaero": {
       "name": "Winaero Tweaker",
       "source": "https://winaero.com/winaero-tweaker/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "25fd5bddd0fae2a036fc",
@@ -365,16 +365,54 @@
         }
       ],
       "version": "1.65.0.0",
-      "lastSuccess": "2026-12-01T05:32:48.449776+00:00",
-      "status": "error",
+      "metadataSource": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/w/winaero/tweaker/1.65.0.0/winaero.tweaker.installer.yaml",
+      "status": "ready",
       "provider": "winget",
-      "error": "HTTP Error 429: Too Many Requests",
-      "reason": "Publisher lookup failed; use the publisher window until refreshed."
+      "recommended": {
+        "Windows/x64": [
+          "25fd5bddd0fae2a036fc"
+        ],
+        "Windows/x86": [
+          "25fd5bddd0fae2a036fc"
+        ],
+        "Windows/arm64": [],
+        "Windows/universal": [],
+        "Windows/All": [
+          "25fd5bddd0fae2a036fc"
+        ],
+        "Linux/x64": [],
+        "Linux/x86": [],
+        "Linux/arm64": [],
+        "Linux/universal": [],
+        "Linux/All": [],
+        "macOS/x64": [],
+        "macOS/x86": [],
+        "macOS/arm64": [],
+        "macOS/universal": [],
+        "macOS/All": [],
+        "Boot ISO/x64": [],
+        "Boot ISO/x86": [],
+        "Boot ISO/arm64": [],
+        "Boot ISO/universal": [],
+        "Boot ISO/All": [],
+        "All/x64": [
+          "25fd5bddd0fae2a036fc"
+        ],
+        "All/x86": [
+          "25fd5bddd0fae2a036fc"
+        ],
+        "All/arm64": [],
+        "All/universal": [],
+        "All/All": [
+          "25fd5bddd0fae2a036fc"
+        ]
+      },
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "shutup": {
       "name": "O&O ShutUp10++",
       "source": "https://www.oo-software.com/en/shutup10",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "bc4b586c1b9804b80c94",
@@ -408,16 +446,62 @@
         }
       ],
       "version": "3.7.1143",
-      "lastSuccess": "2026-12-01T05:32:48.449776+00:00",
-      "status": "error",
+      "metadataSource": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OO-Software/ShutUp10/3.7.1143/OO-Software.ShutUp10.installer.yaml",
+      "status": "ready",
       "provider": "winget",
-      "error": "HTTP Error 429: Too Many Requests",
-      "reason": "Publisher lookup failed; use the publisher window until refreshed."
+      "recommended": {
+        "Windows/x64": [
+          "da41be8f48552cb9e85c"
+        ],
+        "Windows/x86": [
+          "bc4b586c1b9804b80c94"
+        ],
+        "Windows/arm64": [
+          "aa075146e428c7f4c6b4"
+        ],
+        "Windows/universal": [],
+        "Windows/All": [
+          "aa075146e428c7f4c6b4",
+          "da41be8f48552cb9e85c",
+          "bc4b586c1b9804b80c94"
+        ],
+        "Linux/x64": [],
+        "Linux/x86": [],
+        "Linux/arm64": [],
+        "Linux/universal": [],
+        "Linux/All": [],
+        "macOS/x64": [],
+        "macOS/x86": [],
+        "macOS/arm64": [],
+        "macOS/universal": [],
+        "macOS/All": [],
+        "Boot ISO/x64": [],
+        "Boot ISO/x86": [],
+        "Boot ISO/arm64": [],
+        "Boot ISO/universal": [],
+        "Boot ISO/All": [],
+        "All/x64": [
+          "da41be8f48552cb9e85c"
+        ],
+        "All/x86": [
+          "bc4b586c1b9804b80c94"
+        ],
+        "All/arm64": [
+          "aa075146e428c7f4c6b4"
+        ],
+        "All/universal": [],
+        "All/All": [
+          "aa075146e428c7f4c6b4",
+          "da41be8f48552cb9e85c",
+          "bc4b586c1b9804b80c94"
+        ]
+      },
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "win11debloat": {
       "name": "Win11Debloat",
       "source": "https://github.com/Raphire/Win11Debloat/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -425,7 +509,7 @@
     "winutil": {
       "name": "Chris Titus Tech WinUtil",
       "source": "https://github.com/ChrisTitusTech/winutil/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "742384742",
@@ -495,12 +579,12 @@
           "742384742"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "appbuster": {
       "name": "O&O AppBuster",
       "source": "https://www.oo-software.com/en/ooappbuster",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "91c2b03334789910d8f0",
@@ -514,16 +598,50 @@
         }
       ],
       "version": "3.1.1029",
-      "lastSuccess": "2026-12-01T05:32:48.449776+00:00",
-      "status": "error",
+      "metadataSource": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OO-Software/AppBuster/3.1.1029/OO-Software.AppBuster.installer.yaml",
+      "status": "ready",
       "provider": "winget",
-      "error": "HTTP Error 429: Too Many Requests",
-      "reason": "Publisher lookup failed; use the publisher window until refreshed."
+      "recommended": {
+        "Windows/x64": [
+          "91c2b03334789910d8f0"
+        ],
+        "Windows/x86": [],
+        "Windows/arm64": [],
+        "Windows/universal": [],
+        "Windows/All": [
+          "91c2b03334789910d8f0"
+        ],
+        "Linux/x64": [],
+        "Linux/x86": [],
+        "Linux/arm64": [],
+        "Linux/universal": [],
+        "Linux/All": [],
+        "macOS/x64": [],
+        "macOS/x86": [],
+        "macOS/arm64": [],
+        "macOS/universal": [],
+        "macOS/All": [],
+        "Boot ISO/x64": [],
+        "Boot ISO/x86": [],
+        "Boot ISO/arm64": [],
+        "Boot ISO/universal": [],
+        "Boot ISO/All": [],
+        "All/x64": [
+          "91c2b03334789910d8f0"
+        ],
+        "All/x86": [],
+        "All/arm64": [],
+        "All/universal": [],
+        "All/All": [
+          "91c2b03334789910d8f0"
+        ]
+      },
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "optimizernxt": {
       "name": "OptimizerNXT",
       "source": "https://github.com/hellzerg/optimizerNXT/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "344366146",
@@ -593,12 +711,12 @@
           "344366146"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "revo": {
       "name": "Revo Uninstaller Pro Portable",
       "source": "https://www.revouninstaller.com/revo-uninstaller-free-download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -606,7 +724,7 @@
     "bcu": {
       "name": "Bulk Crap Uninstaller",
       "source": "https://github.com/Klocman/Bulk-Crap-Uninstaller/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "549514732",
@@ -712,12 +830,12 @@
           "549508183"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "geek": {
       "name": "Geek Uninstaller",
       "source": "https://geekuninstaller.com/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "6cd17eba8af3b642af04",
@@ -731,16 +849,54 @@
         }
       ],
       "version": "1.6.0.200",
-      "lastSuccess": "2026-12-01T05:32:48.449776+00:00",
-      "status": "error",
+      "metadataSource": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GeekUninstaller/GeekUninstaller/1.6.0.200/GeekUninstaller.GeekUninstaller.installer.yaml",
+      "status": "ready",
       "provider": "winget",
-      "error": "HTTP Error 429: Too Many Requests",
-      "reason": "Publisher lookup failed; use the publisher window until refreshed."
+      "recommended": {
+        "Windows/x64": [
+          "6cd17eba8af3b642af04"
+        ],
+        "Windows/x86": [
+          "6cd17eba8af3b642af04"
+        ],
+        "Windows/arm64": [],
+        "Windows/universal": [],
+        "Windows/All": [
+          "6cd17eba8af3b642af04"
+        ],
+        "Linux/x64": [],
+        "Linux/x86": [],
+        "Linux/arm64": [],
+        "Linux/universal": [],
+        "Linux/All": [],
+        "macOS/x64": [],
+        "macOS/x86": [],
+        "macOS/arm64": [],
+        "macOS/universal": [],
+        "macOS/All": [],
+        "Boot ISO/x64": [],
+        "Boot ISO/x86": [],
+        "Boot ISO/arm64": [],
+        "Boot ISO/universal": [],
+        "Boot ISO/All": [],
+        "All/x64": [
+          "6cd17eba8af3b642af04"
+        ],
+        "All/x86": [
+          "6cd17eba8af3b642af04"
+        ],
+        "All/arm64": [],
+        "All/universal": [],
+        "All/All": [
+          "6cd17eba8af3b642af04"
+        ]
+      },
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "hibit": {
       "name": "HiBit Uninstaller",
       "source": "https://www.hibitsoft.ir/Uninstaller.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "4fe2fca5b6e7b310d1aa",
@@ -796,12 +952,12 @@
           "4fe2fca5b6e7b310d1aa"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "rufus": {
       "name": "Rufus Portable",
       "source": "https://rufus.ie/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "759092336",
@@ -911,12 +1067,12 @@
           "759092552"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "ntlite": {
       "name": "NTLite",
       "source": "https://www.ntlite.com/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "120847af37aca60b15e6",
@@ -940,16 +1096,56 @@
         }
       ],
       "version": "2026.11.13137",
-      "lastSuccess": "2026-12-01T05:32:48.449776+00:00",
-      "status": "error",
+      "metadataSource": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/Nlitesoft/NTLite/2026.11.13137/Nlitesoft.NTLite.installer.yaml",
+      "status": "ready",
       "provider": "winget",
-      "error": "HTTP Error 429: Too Many Requests",
-      "reason": "Publisher lookup failed; use the publisher window until refreshed."
+      "recommended": {
+        "Windows/x64": [
+          "120847af37aca60b15e6"
+        ],
+        "Windows/x86": [
+          "e3b88e86f7681dd3134b"
+        ],
+        "Windows/arm64": [],
+        "Windows/universal": [],
+        "Windows/All": [
+          "120847af37aca60b15e6",
+          "e3b88e86f7681dd3134b"
+        ],
+        "Linux/x64": [],
+        "Linux/x86": [],
+        "Linux/arm64": [],
+        "Linux/universal": [],
+        "Linux/All": [],
+        "macOS/x64": [],
+        "macOS/x86": [],
+        "macOS/arm64": [],
+        "macOS/universal": [],
+        "macOS/All": [],
+        "Boot ISO/x64": [],
+        "Boot ISO/x86": [],
+        "Boot ISO/arm64": [],
+        "Boot ISO/universal": [],
+        "Boot ISO/All": [],
+        "All/x64": [
+          "120847af37aca60b15e6"
+        ],
+        "All/x86": [
+          "e3b88e86f7681dd3134b"
+        ],
+        "All/arm64": [],
+        "All/universal": [],
+        "All/All": [
+          "120847af37aca60b15e6",
+          "e3b88e86f7681dd3134b"
+        ]
+      },
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "easeus": {
       "name": "EaseUS Partition Master",
       "source": "https://www.easeus.com/partition-manager/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -957,7 +1153,7 @@
     "diskgenius": {
       "name": "DiskGenius",
       "source": "https://www.diskgenius.com/download.php",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -965,7 +1161,7 @@
     "minitool": {
       "name": "MiniTool Partition Wizard",
       "source": "https://www.partitionwizard.com/download.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -973,7 +1169,7 @@
     "aomei": {
       "name": "AOMEI Partition Assistant",
       "source": "https://www.diskpart.com/download.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -981,7 +1177,7 @@
     "macrium": {
       "name": "Macrium Reflect",
       "source": "https://www.macrium.com/products/home",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -989,7 +1185,7 @@
     "veeam": {
       "name": "Veeam Agent for Microsoft Windows",
       "source": "https://www.veeam.com/products/free/microsoft-windows.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -997,7 +1193,7 @@
     "testdisk": {
       "name": "TestDisk",
       "source": "https://www.cgsecurity.org/wiki/TestDisk_Download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1005,7 +1201,7 @@
     "photorec": {
       "name": "PhotoRec",
       "source": "https://www.cgsecurity.org/wiki/TestDisk_Download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1013,7 +1209,7 @@
     "dmde": {
       "name": "DMDE",
       "source": "https://dmde.com/download.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1021,7 +1217,7 @@
     "recuva": {
       "name": "Recuva",
       "source": "https://www.ccleaner.com/recuva/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1029,7 +1225,7 @@
     "rstudio": {
       "name": "R-Studio",
       "source": "https://www.r-studio.com/data-recovery-software/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1037,7 +1233,7 @@
     "ufs": {
       "name": "UFS Explorer",
       "source": "https://www.ufsexplorer.com/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1045,7 +1241,7 @@
     "cdi": {
       "name": "CrystalDiskInfo",
       "source": "https://crystalmark.info/en/software/crystaldiskinfo/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "CrystalDiskInfo9_9_5.zip",
@@ -1056,7 +1252,7 @@
           "architecture": "universal",
           "digest": null,
           "redirectHosts": [
-            "phoenixnap.dl.sourceforge.net"
+            "cfhcable.dl.sourceforge.net"
           ]
         }
       ],
@@ -1115,12 +1311,12 @@
           "CrystalDiskInfo9_9_5.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "cdm": {
       "name": "CrystalDiskMark",
       "source": "https://crystalmark.info/en/software/crystaldiskmark/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "5eaeb395ed17f6b6ed27",
@@ -1131,23 +1327,61 @@
           "platform": "Windows",
           "architecture": "x86",
           "redirectHosts": [
+            "cfhcable.dl.sourceforge.net",
             "downloads.sourceforge.net",
-            "netactuate.dl.sourceforge.net",
             "sourceforge.net"
           ]
         }
       ],
       "version": "9.0.3",
-      "lastSuccess": "2026-12-01T05:32:48.449776+00:00",
-      "status": "error",
+      "metadataSource": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CrystalDewWorld/CrystalDiskMark/9.0.3/CrystalDewWorld.CrystalDiskMark.installer.yaml",
+      "status": "ready",
       "provider": "winget",
-      "error": "HTTP Error 429: Too Many Requests",
-      "reason": "Publisher lookup failed; use the publisher window until refreshed."
+      "recommended": {
+        "Windows/x64": [
+          "5eaeb395ed17f6b6ed27"
+        ],
+        "Windows/x86": [
+          "5eaeb395ed17f6b6ed27"
+        ],
+        "Windows/arm64": [],
+        "Windows/universal": [],
+        "Windows/All": [
+          "5eaeb395ed17f6b6ed27"
+        ],
+        "Linux/x64": [],
+        "Linux/x86": [],
+        "Linux/arm64": [],
+        "Linux/universal": [],
+        "Linux/All": [],
+        "macOS/x64": [],
+        "macOS/x86": [],
+        "macOS/arm64": [],
+        "macOS/universal": [],
+        "macOS/All": [],
+        "Boot ISO/x64": [],
+        "Boot ISO/x86": [],
+        "Boot ISO/arm64": [],
+        "Boot ISO/universal": [],
+        "Boot ISO/All": [],
+        "All/x64": [
+          "5eaeb395ed17f6b6ed27"
+        ],
+        "All/x86": [
+          "5eaeb395ed17f6b6ed27"
+        ],
+        "All/arm64": [],
+        "All/universal": [],
+        "All/All": [
+          "5eaeb395ed17f6b6ed27"
+        ]
+      },
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "gsmart": {
       "name": "GSmartControl",
       "source": "https://gsmartcontrol.shaduri.dev/downloads",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "232079345",
@@ -1248,12 +1482,12 @@
           "232079323"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "smartmontools": {
       "name": "smartmontools",
       "source": "https://www.smartmontools.org/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "792367c0f819627a4b9a",
@@ -1269,16 +1503,54 @@
         }
       ],
       "version": "7.5",
-      "lastSuccess": "2026-12-01T05:32:48.449776+00:00",
-      "status": "error",
+      "metadataSource": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/smartmontools/smartmontools/7.5/smartmontools.smartmontools.installer.yaml",
+      "status": "ready",
       "provider": "winget",
-      "error": "HTTP Error 429: Too Many Requests",
-      "reason": "Publisher lookup failed; use the publisher window until refreshed."
+      "recommended": {
+        "Windows/x64": [
+          "792367c0f819627a4b9a"
+        ],
+        "Windows/x86": [
+          "792367c0f819627a4b9a"
+        ],
+        "Windows/arm64": [],
+        "Windows/universal": [],
+        "Windows/All": [
+          "792367c0f819627a4b9a"
+        ],
+        "Linux/x64": [],
+        "Linux/x86": [],
+        "Linux/arm64": [],
+        "Linux/universal": [],
+        "Linux/All": [],
+        "macOS/x64": [],
+        "macOS/x86": [],
+        "macOS/arm64": [],
+        "macOS/universal": [],
+        "macOS/All": [],
+        "Boot ISO/x64": [],
+        "Boot ISO/x86": [],
+        "Boot ISO/arm64": [],
+        "Boot ISO/universal": [],
+        "Boot ISO/All": [],
+        "All/x64": [
+          "792367c0f819627a4b9a"
+        ],
+        "All/x86": [
+          "792367c0f819627a4b9a"
+        ],
+        "All/arm64": [],
+        "All/universal": [],
+        "All/All": [
+          "792367c0f819627a4b9a"
+        ]
+      },
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "hddscan": {
       "name": "HDDScan",
       "source": "https://hddscan.com/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1286,7 +1558,7 @@
     "samsung": {
       "name": "Samsung Magician",
       "source": "https://semiconductor.samsung.com/consumer-storage/magician/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1294,7 +1566,7 @@
     "wd": {
       "name": "Western Digital / SanDisk support",
       "source": "https://support-en.wd.com/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1302,7 +1574,7 @@
     "seatools": {
       "name": "SeaTools",
       "source": "https://www.seagate.com/support/downloads/seatools/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1310,7 +1582,7 @@
     "crucial": {
       "name": "Crucial Storage Executive",
       "source": "https://www.crucial.com/support/storage-executive",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1318,7 +1590,7 @@
     "solidigm": {
       "name": "Solidigm Storage Tool",
       "source": "https://www.solidigm.com/support-page/drivers-downloads.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1326,7 +1598,7 @@
     "kingston": {
       "name": "Kingston SSD Manager",
       "source": "https://www.kingston.com/en/support/technical/ssdmanager",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1334,7 +1606,7 @@
     "hwinfo": {
       "name": "HWiNFO",
       "source": "https://www.hwinfo.com/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "hwi_860.zip",
@@ -1403,12 +1675,12 @@
           "hwi_860.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "cpuz": {
       "name": "CPU-Z",
       "source": "https://www.cpuid.com/softwares/cpu-z.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "fe6a66ce8720c885262e",
@@ -1464,12 +1736,12 @@
           "fe6a66ce8720c885262e"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "gpuz": {
       "name": "GPU-Z",
       "source": "https://www.techpowerup.com/gpuz/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1477,7 +1749,7 @@
     "occt": {
       "name": "OCCT",
       "source": "https://www.ocbase.com/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1485,7 +1757,7 @@
     "prime95": {
       "name": "Prime95",
       "source": "https://www.mersenne.org/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1493,7 +1765,7 @@
     "furmark": {
       "name": "FurMark",
       "source": "https://geeks3d.com/furmark/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1501,7 +1773,7 @@
     "cinebench": {
       "name": "Cinebench",
       "source": "https://www.maxon.net/en/cinebench",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1509,7 +1781,7 @@
     "hwmonitor": {
       "name": "HWMonitor",
       "source": "https://www.cpuid.com/softwares/hwmonitor.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "28463928e8f0a55a8488",
@@ -1565,12 +1837,12 @@
           "28463928e8f0a55a8488"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "coretemp": {
       "name": "Core Temp",
       "source": "https://www.alcpu.com/CoreTemp/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "912a9ff71534750950f3",
@@ -1584,16 +1856,54 @@
         }
       ],
       "version": "1.21.0",
-      "lastSuccess": "2026-12-01T05:32:48.449776+00:00",
-      "status": "error",
+      "metadataSource": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/ALCPU/CoreTemp/1.21.0/ALCPU.CoreTemp.installer.yaml",
+      "status": "ready",
       "provider": "winget",
-      "error": "HTTP Error 429: Too Many Requests",
-      "reason": "Publisher lookup failed; use the publisher window until refreshed."
+      "recommended": {
+        "Windows/x64": [
+          "912a9ff71534750950f3"
+        ],
+        "Windows/x86": [
+          "912a9ff71534750950f3"
+        ],
+        "Windows/arm64": [],
+        "Windows/universal": [],
+        "Windows/All": [
+          "912a9ff71534750950f3"
+        ],
+        "Linux/x64": [],
+        "Linux/x86": [],
+        "Linux/arm64": [],
+        "Linux/universal": [],
+        "Linux/All": [],
+        "macOS/x64": [],
+        "macOS/x86": [],
+        "macOS/arm64": [],
+        "macOS/universal": [],
+        "macOS/All": [],
+        "Boot ISO/x64": [],
+        "Boot ISO/x86": [],
+        "Boot ISO/arm64": [],
+        "Boot ISO/universal": [],
+        "Boot ISO/All": [],
+        "All/x64": [
+          "912a9ff71534750950f3"
+        ],
+        "All/x86": [
+          "912a9ff71534750950f3"
+        ],
+        "All/arm64": [],
+        "All/universal": [],
+        "All/All": [
+          "912a9ff71534750950f3"
+        ]
+      },
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "latencymon": {
       "name": "LatencyMon",
       "source": "https://www.resplendence.com/latencymon",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "f30de6499eb6e7a8670f",
@@ -1645,12 +1955,12 @@
           "f30de6499eb6e7a8670f"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "ddu": {
       "name": "Display Driver Uninstaller",
       "source": "https://www.wagnardsoft.com/display-driver-uninstaller-DDU-",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1658,7 +1968,7 @@
     "sdio": {
       "name": "Snappy Driver Installer Origin",
       "source": "https://www.snappy-driver-installer.org/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1666,7 +1976,7 @@
     "wireshark": {
       "name": "Wireshark",
       "source": "https://www.wireshark.org/download.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "5079103227bb4f00b019",
@@ -1728,12 +2038,12 @@
           "6cd022f62a7699bccb98"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "nmap": {
       "name": "Nmap",
       "source": "https://nmap.org/download.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "ca2eee2a34dff60ea5a5",
@@ -1789,12 +2099,12 @@
           "ca2eee2a34dff60ea5a5"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "angryip": {
       "name": "Angry IP Scanner",
       "source": "https://angryip.org/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "756342387",
@@ -1964,12 +2274,12 @@
           "756355746"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "advancedip": {
       "name": "Advanced IP Scanner",
       "source": "https://www.advanced-ip-scanner.com/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1977,7 +2287,7 @@
     "iperf3": {
       "name": "iperf3",
       "source": "https://software.es.net/iperf/obtaining.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -1985,7 +2295,7 @@
     "putty": {
       "name": "PuTTY",
       "source": "https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "55a59a8d7293d526dede",
@@ -2099,12 +2409,12 @@
           "12de040899446cfb40bc"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "winscp": {
       "name": "WinSCP",
       "source": "https://winscp.net/eng/downloads.php",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "b008b0ccb12ed906de84",
@@ -2115,8 +2425,8 @@
           "platform": "Windows",
           "architecture": "x86",
           "redirectHosts": [
-            "downloads.sourceforge.net",
-            "phoenixnap.dl.sourceforge.net"
+            "cfhcable.dl.sourceforge.net",
+            "downloads.sourceforge.net"
           ]
         },
         {
@@ -2128,8 +2438,8 @@
           "platform": "Windows",
           "architecture": "x86",
           "redirectHosts": [
-            "downloads.sourceforge.net",
-            "phoenixnap.dl.sourceforge.net"
+            "cfhcable.dl.sourceforge.net",
+            "downloads.sourceforge.net"
           ]
         }
       ],
@@ -2176,12 +2486,12 @@
           "b008b0ccb12ed906de84"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "rustdesk": {
       "name": "RustDesk",
       "source": "https://rustdesk.com/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "727063823",
@@ -2497,12 +2807,12 @@
           "727178177"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "anydesk": {
       "name": "AnyDesk",
       "source": "https://anydesk.com/en/downloads/windows",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "96f1d7015147c798ccc2",
@@ -2558,12 +2868,12 @@
           "96f1d7015147c798ccc2"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "tailscale": {
       "name": "Tailscale",
       "source": "https://tailscale.com/download/windows",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "c2fb5c549b746fa850d7",
@@ -2657,12 +2967,12 @@
           "34d8ad11b6e167a58173"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "safetyscanner": {
       "name": "Microsoft Safety Scanner",
       "source": "https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -2670,7 +2980,7 @@
     "eek": {
       "name": "Emsisoft Emergency Kit",
       "source": "https://www.emsisoft.com/en/emergency-kit/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -2678,7 +2988,7 @@
     "malwarebytes": {
       "name": "Malwarebytes",
       "source": "https://www.malwarebytes.com/mwb-download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -2686,7 +2996,7 @@
     "adwcleaner": {
       "name": "AdwCleaner",
       "source": "https://www.malwarebytes.com/adwcleaner",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -2694,7 +3004,7 @@
     "firefox": {
       "name": "Firefox Portable",
       "source": "https://portableapps.com/apps/internet/firefox_portable",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -2702,58 +3012,58 @@
     "chrome": {
       "name": "Google Chrome installer",
       "source": "https://chromeenterprise.google/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
-          "id": "73e7cfde0d0973215a65",
+          "id": "774aad3dd80f061c2846",
           "name": "googlechromestandaloneenterprise.msi",
           "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise.msi",
-          "digest": "sha256:f8a1182ea78333a8790eb74a3a1c444f21bfbff3c7fa36337966c868a9d8829a",
+          "digest": "sha256:54f7e72fca6918ad521b5ade676f4631fb8cf274374d34420b0b6257b353b7de",
           "size": 0,
           "platform": "Windows",
           "architecture": "x86",
           "redirectHosts": []
         },
         {
-          "id": "390d7b3c3f4a9334a58e",
+          "id": "eef5f89789b76fa67c0b",
           "name": "googlechromestandaloneenterprise64.msi",
           "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
-          "digest": "sha256:aa958c31c82a744eba52e1354bf2d97ae3b413d5ecd14125bdf7db1b1f44c99b",
+          "digest": "sha256:e2203d4eb872e45ab6ccae4e83a4835be62b79a9a9da63fd2446b108628af86e",
           "size": 0,
           "platform": "Windows",
           "architecture": "x64",
           "redirectHosts": []
         },
         {
-          "id": "581b0182cb8e2c20dd84",
+          "id": "9d30bbb34f536b9fe58b",
           "name": "googlechromestandaloneenterprise_arm64.msi",
           "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise_arm64.msi",
-          "digest": "sha256:7fd3e26f53e2e9536dcd906006745e68e087853fad27554c6f7a2bc6cc776387",
+          "digest": "sha256:ca00f2ba61830e0c79efb441584d6a153c640e1fd0d579d9e2d62bb19277497b",
           "size": 0,
           "platform": "Windows",
           "architecture": "arm64",
           "redirectHosts": []
         }
       ],
-      "version": "158.0.8127.89",
-      "metadataSource": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/Chrome/158.0.8127.89/Google.Chrome.installer.yaml",
+      "version": "158.0.8127.108",
+      "metadataSource": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/Chrome/158.0.8127.108/Google.Chrome.installer.yaml",
       "status": "ready",
       "provider": "winget",
       "recommended": {
         "Windows/x64": [
-          "390d7b3c3f4a9334a58e"
+          "eef5f89789b76fa67c0b"
         ],
         "Windows/x86": [
-          "73e7cfde0d0973215a65"
+          "774aad3dd80f061c2846"
         ],
         "Windows/arm64": [
-          "581b0182cb8e2c20dd84"
+          "9d30bbb34f536b9fe58b"
         ],
         "Windows/universal": [],
         "Windows/All": [
-          "73e7cfde0d0973215a65",
-          "390d7b3c3f4a9334a58e",
-          "581b0182cb8e2c20dd84"
+          "774aad3dd80f061c2846",
+          "eef5f89789b76fa67c0b",
+          "9d30bbb34f536b9fe58b"
         ],
         "Linux/x64": [],
         "Linux/x86": [],
@@ -2771,27 +3081,27 @@
         "Boot ISO/universal": [],
         "Boot ISO/All": [],
         "All/x64": [
-          "390d7b3c3f4a9334a58e"
+          "eef5f89789b76fa67c0b"
         ],
         "All/x86": [
-          "73e7cfde0d0973215a65"
+          "774aad3dd80f061c2846"
         ],
         "All/arm64": [
-          "581b0182cb8e2c20dd84"
+          "9d30bbb34f536b9fe58b"
         ],
         "All/universal": [],
         "All/All": [
-          "73e7cfde0d0973215a65",
-          "390d7b3c3f4a9334a58e",
-          "581b0182cb8e2c20dd84"
+          "774aad3dd80f061c2846",
+          "eef5f89789b76fa67c0b",
+          "9d30bbb34f536b9fe58b"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "edge": {
       "name": "Microsoft Edge installer",
       "source": "https://www.microsoft.com/en-us/edge/business/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "878aba8be4512ac0d07c",
@@ -2825,16 +3135,62 @@
         }
       ],
       "version": "156.0.4314.58",
-      "lastSuccess": "2026-12-01T05:32:48.449776+00:00",
-      "status": "error",
+      "metadataSource": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Edge/156.0.4314.58/Microsoft.Edge.installer.yaml",
+      "status": "ready",
       "provider": "winget",
-      "error": "HTTP Error 429: Too Many Requests",
-      "reason": "Publisher lookup failed; use the publisher window until refreshed."
+      "recommended": {
+        "Windows/x64": [
+          "878aba8be4512ac0d07c"
+        ],
+        "Windows/x86": [
+          "695664d9a19f70048fc0"
+        ],
+        "Windows/arm64": [
+          "a2ece0b63cfcaa721865"
+        ],
+        "Windows/universal": [],
+        "Windows/All": [
+          "a2ece0b63cfcaa721865",
+          "878aba8be4512ac0d07c",
+          "695664d9a19f70048fc0"
+        ],
+        "Linux/x64": [],
+        "Linux/x86": [],
+        "Linux/arm64": [],
+        "Linux/universal": [],
+        "Linux/All": [],
+        "macOS/x64": [],
+        "macOS/x86": [],
+        "macOS/arm64": [],
+        "macOS/universal": [],
+        "macOS/All": [],
+        "Boot ISO/x64": [],
+        "Boot ISO/x86": [],
+        "Boot ISO/arm64": [],
+        "Boot ISO/universal": [],
+        "Boot ISO/All": [],
+        "All/x64": [
+          "878aba8be4512ac0d07c"
+        ],
+        "All/x86": [
+          "695664d9a19f70048fc0"
+        ],
+        "All/arm64": [
+          "a2ece0b63cfcaa721865"
+        ],
+        "All/universal": [],
+        "All/All": [
+          "a2ece0b63cfcaa721865",
+          "878aba8be4512ac0d07c",
+          "695664d9a19f70048fc0"
+        ]
+      },
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "7zip": {
       "name": "7-Zip",
       "source": "https://www.7-zip.org/download.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "720542630",
@@ -3103,12 +3459,12 @@
           "720543968"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "nanazip": {
       "name": "NanaZip",
       "source": "https://github.com/M2Team/NanaZip/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "678682401",
@@ -3238,12 +3594,12 @@
           "678671715"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "notepad": {
       "name": "Notepad++",
       "source": "https://notepad-plus-plus.org/downloads/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "737585155",
@@ -3402,17 +3758,71 @@
           ]
         }
       ],
+      "tool": "notepad",
+      "folder": "20_PORTABLE_APPS/Text-Editors/Notepad++",
+      "platforms": [
+        "Windows"
+      ],
       "version": "v8.9.9.1",
-      "lastSuccess": "2026-11-30T17:24:13.984345+00:00",
-      "status": "error",
+      "status": "ready",
       "provider": "github",
-      "error": "HTTP Error 618: jwt:expired",
-      "reason": "Publisher lookup failed; use the publisher window until refreshed."
+      "recommended": {
+        "Windows/x64": [
+          "737586157"
+        ],
+        "Windows/x86": [
+          "737585584"
+        ],
+        "Windows/arm64": [
+          "737585719"
+        ],
+        "Windows/universal": [
+          "737585584"
+        ],
+        "Windows/All": [
+          "737585584",
+          "737585719",
+          "737586157"
+        ],
+        "Linux/x64": [],
+        "Linux/x86": [],
+        "Linux/arm64": [],
+        "Linux/universal": [],
+        "Linux/All": [],
+        "macOS/x64": [],
+        "macOS/x86": [],
+        "macOS/arm64": [],
+        "macOS/universal": [],
+        "macOS/All": [],
+        "Boot ISO/x64": [],
+        "Boot ISO/x86": [],
+        "Boot ISO/arm64": [],
+        "Boot ISO/universal": [],
+        "Boot ISO/All": [],
+        "All/x64": [
+          "737586157"
+        ],
+        "All/x86": [
+          "737585584"
+        ],
+        "All/arm64": [
+          "737585719"
+        ],
+        "All/universal": [
+          "737585584"
+        ],
+        "All/All": [
+          "737585584",
+          "737585719",
+          "737586157"
+        ]
+      },
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "vscode": {
       "name": "Visual Studio Code (VS Code / portable)",
       "source": "https://code.visualstudio.com/docs/setup/portable",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -3420,7 +3830,7 @@
     "winmerge": {
       "name": "WinMerge",
       "source": "https://winmerge.org/downloads/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "800670421",
@@ -3628,12 +4038,12 @@
           "800670421"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "everything": {
       "name": "Everything",
       "source": "https://www.voidtools.com/downloads/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "84812323eb41e5ee550a",
@@ -3769,12 +4179,12 @@
           "edde6205e9800b406707"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "wiztree": {
       "name": "WizTree",
       "source": "https://diskanalyzer.com/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "632e9d496c768d9a3179",
@@ -3790,16 +4200,54 @@
         }
       ],
       "version": "4.34",
-      "lastSuccess": "2026-12-01T05:32:48.449776+00:00",
-      "status": "error",
+      "metadataSource": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AntibodySoftware/WizTree/4.34/AntibodySoftware.WizTree.installer.yaml",
+      "status": "ready",
       "provider": "winget",
-      "error": "HTTP Error 429: Too Many Requests",
-      "reason": "Publisher lookup failed; use the publisher window until refreshed."
+      "recommended": {
+        "Windows/x64": [
+          "632e9d496c768d9a3179"
+        ],
+        "Windows/x86": [
+          "632e9d496c768d9a3179"
+        ],
+        "Windows/arm64": [],
+        "Windows/universal": [],
+        "Windows/All": [
+          "632e9d496c768d9a3179"
+        ],
+        "Linux/x64": [],
+        "Linux/x86": [],
+        "Linux/arm64": [],
+        "Linux/universal": [],
+        "Linux/All": [],
+        "macOS/x64": [],
+        "macOS/x86": [],
+        "macOS/arm64": [],
+        "macOS/universal": [],
+        "macOS/All": [],
+        "Boot ISO/x64": [],
+        "Boot ISO/x86": [],
+        "Boot ISO/arm64": [],
+        "Boot ISO/universal": [],
+        "Boot ISO/All": [],
+        "All/x64": [
+          "632e9d496c768d9a3179"
+        ],
+        "All/x86": [
+          "632e9d496c768d9a3179"
+        ],
+        "All/arm64": [],
+        "All/universal": [],
+        "All/All": [
+          "632e9d496c768d9a3179"
+        ]
+      },
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "treesize": {
       "name": "TreeSize Free",
       "source": "https://www.jam-software.com/treesize_free",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "a21466729ccc4f7069c1",
@@ -3851,12 +4299,12 @@
           "a21466729ccc4f7069c1"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "fastcopy": {
       "name": "FastCopy",
       "source": "https://fastcopy.jp/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "5fc07d8e7ae4b97b7368",
@@ -3915,12 +4363,12 @@
           "5fc07d8e7ae4b97b7368"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "freefilesync": {
       "name": "FreeFileSync",
       "source": "https://freefilesync.org/download.php",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -3928,7 +4376,7 @@
     "sumatra": {
       "name": "SumatraPDF",
       "source": "https://www.sumatrapdfreader.org/download-free-pdf-viewer",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "1dac6e4c8b1e189fb366",
@@ -4054,12 +4502,12 @@
           "1dac6e4c8b1e189fb366"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "pdfarranger": {
       "name": "PDF Arranger",
       "source": "https://github.com/pdfarranger/pdfarranger/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "427605108",
@@ -4141,12 +4589,12 @@
           "427605286"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "libreoffice": {
       "name": "LibreOffice Portable",
       "source": "https://portableapps.com/apps/office/libreoffice_portable",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -4154,7 +4602,7 @@
     "onlyoffice": {
       "name": "ONLYOFFICE Desktop Editors",
       "source": "https://www.onlyoffice.com/download-desktop.aspx",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "636648046",
@@ -4616,12 +5064,12 @@
           "636645737"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "vlc": {
       "name": "VLC Portable",
       "source": "https://portableapps.com/apps/music_video/vlc_portable",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -4629,7 +5077,7 @@
     "mediainfo": {
       "name": "MediaInfo",
       "source": "https://mediaarea.net/en/MediaInfo/Download/Windows",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "5edaeb80c8aecfe4be09",
@@ -4701,12 +5149,12 @@
           "b6b280b47886db630581"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "handbrake": {
       "name": "HandBrake",
       "source": "https://handbrake.fr/downloads.php",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "441100393",
@@ -4895,12 +5343,12 @@
           "441100166"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "audacity": {
       "name": "Audacity",
       "source": "https://www.audacityteam.org/download/windows/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "701279402",
@@ -5104,12 +5552,12 @@
           "701286452"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "irfanview": {
       "name": "IrfanView",
       "source": "https://www.irfanview.com/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "f0a12033beaf42ca8490",
@@ -5177,12 +5625,12 @@
           "fab49199b1b6c6760893"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "gimp": {
       "name": "GIMP",
       "source": "https://www.gimp.org/downloads/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "156fd1df4abd9643b692",
@@ -5193,7 +5641,7 @@
           "platform": "Windows",
           "architecture": "x64",
           "redirectHosts": [
-            "forksystems.mm.fcix.net"
+            "abqix.mm.fcix.net"
           ]
         }
       ],
@@ -5236,12 +5684,12 @@
           "156fd1df4abd9643b692"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "powershell": {
       "name": "PowerShell 7",
       "source": "https://github.com/PowerShell/PowerShell/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "732754732",
@@ -5611,12 +6059,12 @@
           "732756922"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "git": {
       "name": "Git Portable",
       "source": "https://git-scm.com/downloads/win",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "813861095",
@@ -5844,12 +6292,12 @@
           "813862789"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "python": {
       "name": "Python embeddable package",
       "source": "https://www.python.org/downloads/windows/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -5857,7 +6305,7 @@
     "curl": {
       "name": "curl",
       "source": "https://curl.se/windows/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -5865,7 +6313,7 @@
     "jq": {
       "name": "jq",
       "source": "https://jqlang.org/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "453012753",
@@ -6001,12 +6449,12 @@
           "453012791"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "sqlite": {
       "name": "SQLite tools",
       "source": "https://sqlite.org/download.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6014,7 +6462,7 @@
     "ventoy": {
       "name": "Ventoy installer",
       "source": "https://www.ventoy.net/en/download.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "623861621",
@@ -6123,12 +6571,12 @@
           "623861621"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "usbtree": {
       "name": "USB Device Tree Viewer",
       "source": "https://www.uwe-sieber.de/usbtreeview_e.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6136,7 +6584,7 @@
     "usbdeview": {
       "name": "USBDeview",
       "source": "https://www.nirsoft.net/utils/usb_devices_view.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6144,7 +6592,7 @@
     "mct": {
       "name": "Windows Media Creation Tool",
       "source": "https://www.microsoft.com/en-us/software-download/windows11",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6152,7 +6600,7 @@
     "etcher": {
       "name": "balenaEtcher",
       "source": "https://etcher.balena.io/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "666836790",
@@ -6337,12 +6785,12 @@
           "666836789"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "unigetui": {
       "name": "UniGetUI",
       "source": "https://github.com/Devolutions/UniGetUI/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "743720403",
@@ -6606,12 +7054,12 @@
           "743720554"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "chocolatey": {
       "name": "Chocolatey",
       "source": "https://chocolatey.org/install",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -6619,7 +7067,7 @@
     "scoop": {
       "name": "Scoop",
       "source": "https://scoop.sh/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -6627,7 +7075,7 @@
     "proxmox": {
       "name": "Proxmox VE ISO",
       "source": "https://www.proxmox.com/en/downloads",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6635,7 +7083,7 @@
     "debian": {
       "name": "Debian Live",
       "source": "https://www.debian.org/CD/live/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6643,7 +7091,7 @@
     "vcredist": {
       "name": "Microsoft Visual C++ Redistributables",
       "source": "https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6651,7 +7099,7 @@
     "dotnet": {
       "name": ".NET Desktop Runtime",
       "source": "https://dotnet.microsoft.com/en-us/download/dotnet",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6659,7 +7107,7 @@
     "directx": {
       "name": "DirectX End-User Runtimes",
       "source": "https://www.microsoft.com/en-us/download/details.aspx?id=8109",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6667,7 +7115,7 @@
     "steam": {
       "name": "Steam",
       "source": "https://store.steampowered.com/about/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "6ab9e6283dbf7f6beb06",
@@ -6723,12 +7171,12 @@
           "6ab9e6283dbf7f6beb06"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "epic": {
       "name": "Epic Games Launcher",
       "source": "https://store.epicgames.com/en-US/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "c6dd580c8c4adc680d86",
@@ -6780,12 +7228,12 @@
           "c6dd580c8c4adc680d86"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "battlenet": {
       "name": "Battle.net",
       "source": "https://download.battle.net/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6793,7 +7241,7 @@
     "intel-network": {
       "name": "Intel Ethernet / Wi-Fi / Bluetooth",
       "source": "https://www.intel.com/content/www/us/en/download-center/home.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6801,7 +7249,7 @@
     "intel-chipset": {
       "name": "Intel Chipset Device Software",
       "source": "https://www.intel.com/content/www/us/en/download-center/home.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6809,7 +7257,7 @@
     "intel-gpu": {
       "name": "Intel Graphics / Arc drivers",
       "source": "https://www.intel.com/content/www/us/en/download-center/home.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6817,7 +7265,7 @@
     "amd-chipset": {
       "name": "AMD chipset drivers",
       "source": "https://www.amd.com/en/support/download/drivers.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6825,7 +7273,7 @@
     "amd-gpu": {
       "name": "AMD Software: Adrenalin Edition",
       "source": "https://www.amd.com/en/support/download/drivers.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6833,7 +7281,7 @@
     "nvidia": {
       "name": "NVIDIA graphics drivers",
       "source": "https://www.nvidia.com/en-us/drivers/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6841,7 +7289,7 @@
     "realtek": {
       "name": "Realtek network / audio drivers",
       "source": "https://www.realtek.com/Download/List",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6849,7 +7297,7 @@
     "hpia": {
       "name": "HP Image Assistant",
       "source": "https://ftp.ext.hp.com/pub/caps-softpaq/cmit/HPIA.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6857,7 +7305,7 @@
     "dell": {
       "name": "Dell Command Update",
       "source": "https://www.dell.com/support/kbdoc/en-us/000177325/dell-command-update",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6865,7 +7313,7 @@
     "lenovo": {
       "name": "Lenovo System Update",
       "source": "https://support.lenovo.com/us/en/solutions/ht003029",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6873,7 +7321,7 @@
     "surface": {
       "name": "Microsoft Surface driver / firmware packs",
       "source": "https://learn.microsoft.com/en-us/surface/manage-surface-driver-and-firmware-updates",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6881,7 +7329,7 @@
     "firmware-hp": {
       "name": "HP firmware / BIOS support",
       "source": "https://support.hp.com/us-en/drivers",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6889,7 +7337,7 @@
     "firmware-dell": {
       "name": "Dell firmware / BIOS support",
       "source": "https://www.dell.com/support/home/en-us?app=drivers",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6897,7 +7345,7 @@
     "firmware-lenovo": {
       "name": "Lenovo firmware / BIOS support",
       "source": "https://support.lenovo.com/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6905,7 +7353,7 @@
     "firmware-asus": {
       "name": "ASUS firmware / BIOS support",
       "source": "https://www.asus.com/support/download-center/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6913,7 +7361,7 @@
     "firmware-acer": {
       "name": "Acer firmware / BIOS support",
       "source": "https://www.acer.com/us-en/support/drivers-and-manuals",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6921,7 +7369,7 @@
     "firmware-msi": {
       "name": "MSI firmware / BIOS support",
       "source": "https://www.msi.com/support/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6929,7 +7377,7 @@
     "firmware-gigabyte": {
       "name": "Gigabyte firmware / BIOS support",
       "source": "https://www.gigabyte.com/Support",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6937,7 +7385,7 @@
     "firmware-intel": {
       "name": "Intel firmware / BIOS support",
       "source": "https://www.intel.com/content/www/us/en/download-center/home.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6945,7 +7393,7 @@
     "firmware-amd": {
       "name": "AMD firmware / BIOS support",
       "source": "https://www.amd.com/en/support/download/drivers.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6953,7 +7401,7 @@
     "firmware-nvidia": {
       "name": "NVIDIA firmware / BIOS support",
       "source": "https://www.nvidia.com/en-us/drivers/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -6961,7 +7409,7 @@
     "sysinternals": {
       "name": "Sysinternals Suite",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "SysinternalsSuite.zip",
@@ -7030,12 +7478,12 @@
           "SysinternalsSuite.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "autoruns": {
       "name": "Autoruns",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "Autoruns.zip",
@@ -7104,12 +7552,12 @@
           "Autoruns.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "process-explorer": {
       "name": "Process Explorer",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "ProcessExplorer.zip",
@@ -7178,12 +7626,12 @@
           "ProcessExplorer.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "procmon": {
       "name": "Process Monitor",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/procmon",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "ProcessMonitor.zip",
@@ -7252,12 +7700,12 @@
           "ProcessMonitor.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "tcpview": {
       "name": "TCPView",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/tcpview",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "TCPView.zip",
@@ -7326,12 +7774,12 @@
           "TCPView.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "rammap": {
       "name": "RAMMap",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/rammap",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "RAMMap.zip",
@@ -7400,12 +7848,12 @@
           "RAMMap.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "disk2vhd": {
       "name": "Disk2vhd",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/disk2vhd",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "Disk2vhd.zip",
@@ -7474,12 +7922,12 @@
           "Disk2vhd.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "sigcheck": {
       "name": "Sigcheck",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/sigcheck",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "Sigcheck.zip",
@@ -7548,12 +7996,12 @@
           "Sigcheck.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "pstools": {
       "name": "PsTools",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/pstools",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "PSTools.zip",
@@ -7622,12 +8070,12 @@
           "PSTools.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "procdump": {
       "name": "ProcDump",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/procdump",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "Procdump.zip",
@@ -7696,12 +8144,12 @@
           "Procdump.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "handle": {
       "name": "Handle",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/handle",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "Handle.zip",
@@ -7770,12 +8218,12 @@
           "Handle.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "strings": {
       "name": "Strings",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/strings",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "Strings.zip",
@@ -7844,12 +8292,12 @@
           "Strings.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "sdelete": {
       "name": "SDelete",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/sdelete",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "SDelete.zip",
@@ -7918,12 +8366,12 @@
           "SDelete.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "zoomit": {
       "name": "ZoomIt",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/zoomit",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "ZoomIt.zip",
@@ -7992,12 +8440,12 @@
           "ZoomIt.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "psping": {
       "name": "PsPing",
       "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/psping",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "PSTools.zip",
@@ -8066,12 +8514,12 @@
           "PSTools.zip"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "sfc": {
       "name": "System File Checker",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8079,7 +8527,7 @@
     "dism": {
       "name": "DISM component store repair",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8087,7 +8535,7 @@
     "chkdsk": {
       "name": "CHKDSK read-only check",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8095,7 +8543,7 @@
     "msconfig": {
       "name": "System Configuration",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8103,7 +8551,7 @@
     "msinfo32": {
       "name": "System Information",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8111,7 +8559,7 @@
     "dxdiag": {
       "name": "DirectX Diagnostic Tool",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8119,7 +8567,7 @@
     "eventvwr": {
       "name": "Event Viewer",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8127,7 +8575,7 @@
     "perfmon": {
       "name": "Performance Monitor",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8135,7 +8583,7 @@
     "reliability": {
       "name": "Reliability Monitor",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8143,7 +8591,7 @@
     "resmon": {
       "name": "Resource Monitor",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8151,7 +8599,7 @@
     "taskmgr": {
       "name": "Task Manager",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8159,7 +8607,7 @@
     "services": {
       "name": "Services console",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8167,7 +8615,7 @@
     "devmgmt": {
       "name": "Device Manager",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8175,7 +8623,7 @@
     "diskmgmt": {
       "name": "Disk Management",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8183,7 +8631,7 @@
     "diskpart": {
       "name": "DiskPart inventory",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8191,7 +8639,7 @@
     "compmgmt": {
       "name": "Computer Management",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8199,7 +8647,7 @@
     "regedit": {
       "name": "Registry Editor",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8207,7 +8655,7 @@
     "gpedit": {
       "name": "Local Group Policy Editor",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8215,7 +8663,7 @@
     "secpol": {
       "name": "Local Security Policy",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8223,7 +8671,7 @@
     "netplwiz": {
       "name": "User Accounts",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8231,7 +8679,7 @@
     "cleanmgr": {
       "name": "Disk Cleanup",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8239,7 +8687,7 @@
     "mrt": {
       "name": "Malicious Software Removal Tool",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8247,7 +8695,7 @@
     "optionalfeatures": {
       "name": "Windows Features",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8255,7 +8703,7 @@
     "appwiz": {
       "name": "Programs and Features",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8263,7 +8711,7 @@
     "ncpa": {
       "name": "Network Connections",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8271,7 +8719,7 @@
     "powercfg": {
       "name": "Power configuration report",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8279,7 +8727,7 @@
     "winget": {
       "name": "WinGet package manager",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8287,7 +8735,7 @@
     "winget-upgrade": {
       "name": "WinGet upgrade preview",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8295,7 +8743,7 @@
     "winget-export": {
       "name": "Export package list",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8303,7 +8751,7 @@
     "winget-install": {
       "name": "Install common software with WinGet",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8311,7 +8759,7 @@
     "robocopy": {
       "name": "Robocopy copy preview",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8319,7 +8767,7 @@
     "cipher": {
       "name": "EFS encryption information",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8327,7 +8775,7 @@
     "manage-bde": {
       "name": "BitLocker status",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8335,7 +8783,7 @@
     "reagentc": {
       "name": "Windows RE status",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8343,7 +8791,7 @@
     "bcdedit": {
       "name": "BCD inspection",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8351,7 +8799,7 @@
     "ipconfig": {
       "name": "IP configuration",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8359,7 +8807,7 @@
     "dns": {
       "name": "DNS lookup",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8367,7 +8815,7 @@
     "tracert": {
       "name": "Route trace",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8375,7 +8823,7 @@
     "porttest": {
       "name": "TCP port test",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8383,7 +8831,7 @@
     "netadapter": {
       "name": "Network adapter status",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8391,7 +8839,7 @@
     "netip": {
       "name": "PowerShell IP configuration",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8399,7 +8847,7 @@
     "flushdns": {
       "name": "Flush DNS cache",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8407,7 +8855,7 @@
     "winsock": {
       "name": "Winsock reset",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8415,7 +8863,7 @@
     "ping": {
       "name": "Packet loss sample",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8423,7 +8871,7 @@
     "wlan": {
       "name": "Wi-Fi interface details",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8431,7 +8879,7 @@
     "arp": {
       "name": "Neighbor / duplicate IP inspection",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8439,7 +8887,7 @@
     "restore": {
       "name": "System Restore",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8447,7 +8895,7 @@
     "installer": {
       "name": "Windows Installer service check",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8455,7 +8903,7 @@
     "quickassist": {
       "name": "Windows Quick Assist",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8463,7 +8911,7 @@
     "defenderoffline": {
       "name": "Microsoft Defender Offline",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8471,7 +8919,7 @@
     "ddrescue": {
       "name": "GNU ddrescue",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8479,7 +8927,7 @@
     "dd": {
       "name": "dd",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8487,7 +8935,7 @@
     "ssh": {
       "name": "OpenSSH client",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8495,7 +8943,7 @@
     "mdadm": {
       "name": "Linux software RAID",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8503,7 +8951,7 @@
     "lvm": {
       "name": "LVM inventory",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8511,7 +8959,7 @@
     "zfs": {
       "name": "ZFS pool status",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8519,7 +8967,7 @@
     "lsblk": {
       "name": "Linux block device inventory",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8527,7 +8975,7 @@
     "mount": {
       "name": "Read-only filesystem mounting",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8535,7 +8983,7 @@
     "rsync": {
       "name": "rsync dry run",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8543,7 +8991,7 @@
     "fsck": {
       "name": "Filesystem check planning",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8551,7 +8999,7 @@
     "ip-linux": {
       "name": "Linux network inventory",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8559,7 +9007,7 @@
     "unattend": {
       "name": "Windows unattended language template",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8567,7 +9015,7 @@
     "reference": {
       "name": "Offline technician reference",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8575,7 +9023,7 @@
     "inventory-script": {
       "name": "Update toolkit inventory",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8583,7 +9031,7 @@
     "metadata-script": {
       "name": "Update toolkit metadata",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8591,7 +9039,7 @@
     "download-script": {
       "name": "Preview / download reviewed tools",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8599,7 +9047,7 @@
     "diagnostic-script": {
       "name": "Collect PC diagnostics",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8607,7 +9055,7 @@
     "network-script": {
       "name": "Inspect network configuration",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8615,7 +9063,7 @@
     "repair-script": {
       "name": "Windows system file repair helper",
       "source": "",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -8623,7 +9071,7 @@
     "obs": {
       "name": "OBS Studio",
       "source": "https://obsproject.com/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "777522632",
@@ -8832,12 +9280,12 @@
           "777522631"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "obsidian": {
       "name": "Obsidian",
       "source": "https://obsidian.md/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "95247bf6e5013560474d",
@@ -8891,12 +9339,12 @@
           "95247bf6e5013560474d"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "4kdownloader": {
       "name": "4K Video Downloader Plus",
       "source": "https://www.4kdownload.com/products/videodownloader",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "8934d9251a58e1c305ed",
@@ -8948,12 +9396,12 @@
           "8934d9251a58e1c305ed"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "shotcut": {
       "name": "Shotcut",
       "source": "https://shotcut.org/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "756255540",
@@ -9111,12 +9559,12 @@
           "756278142"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "kdenlive": {
       "name": "Kdenlive",
       "source": "https://kdenlive.org/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "afc5e4efb32c7c340105",
@@ -9127,7 +9575,7 @@
           "platform": "Windows",
           "architecture": "x64",
           "redirectHosts": [
-            "paducahix.mm.fcix.net"
+            "mirrors.xtom.com"
           ]
         }
       ],
@@ -9170,12 +9618,12 @@
           "afc5e4efb32c7c340105"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "openshot": {
       "name": "OpenShot",
       "source": "https://www.openshot.org/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "700065885",
@@ -9289,12 +9737,12 @@
           "700065298"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "thunderbird": {
       "name": "Mozilla Thunderbird",
       "source": "https://www.thunderbird.net/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "e4cbff1e57e7d5997e32",
@@ -9362,12 +9810,12 @@
           "b6e29e1103cf848a9986"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "betterbird": {
       "name": "Betterbird",
       "source": "https://www.betterbird.eu/downloads/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "5d3889ed8e0d9a25fc36",
@@ -9419,12 +9867,12 @@
           "5d3889ed8e0d9a25fc36"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "clawsmail": {
       "name": "Claws Mail",
       "source": "https://www.claws-mail.org/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -9432,7 +9880,7 @@
     "joplin": {
       "name": "Joplin",
       "source": "https://joplinapp.org/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "768530799",
@@ -9644,12 +10092,12 @@
           "768530799"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "remmina": {
       "name": "Remmina",
       "source": "https://remmina.org/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -9657,7 +10105,7 @@
     "meshcentral": {
       "name": "MeshCentral",
       "source": "https://meshcentral.com/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -9665,7 +10113,7 @@
     "syncthing": {
       "name": "Syncthing",
       "source": "https://syncthing.net/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "661539539",
@@ -10129,12 +10577,12 @@
           "661539920"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "keepassxc": {
       "name": "KeePassXC",
       "source": "https://keepassxc.org/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "670597741",
@@ -10354,12 +10802,12 @@
           "662947406"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "bleachbit": {
       "name": "BleachBit",
       "source": "https://www.bleachbit.org/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "664226471",
@@ -10687,12 +11135,12 @@
           "664227190"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "easeus-drw": {
       "name": "EaseUS Data Recovery Wizard",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10700,7 +11148,7 @@
     "easeus-drw-mac": {
       "name": "EaseUS Data Recovery Wizard for Mac",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10708,7 +11156,7 @@
     "easeus-partition-mac": {
       "name": "EaseUS Partition Master for Mac",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10716,7 +11164,7 @@
     "easeus-todo-backup": {
       "name": "EaseUS Todo Backup (Free / Home / Enterprise)",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10724,7 +11172,7 @@
     "easeus-todo-backup-mac": {
       "name": "EaseUS Todo Backup for Mac",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10732,7 +11180,7 @@
     "easeus-pctrans": {
       "name": "EaseUS Todo PCTrans (Free / Pro / Technician)",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10740,7 +11188,7 @@
     "easeus-diskcopy": {
       "name": "EaseUS Disk Copy (Pro / Technician)",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10748,7 +11196,7 @@
     "easeus-mobisaver": {
       "name": "EaseUS MobiSaver for iOS",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10756,7 +11204,7 @@
     "easeus-mobisaver-mac": {
       "name": "EaseUS MobiSaver for Mac",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10764,7 +11212,7 @@
     "easeus-mobisaver-android": {
       "name": "EaseUS MobiSaver for Android",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10772,7 +11220,7 @@
     "easeus-mobisaver-app": {
       "name": "EaseUS MobiSaver Android App",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10780,7 +11228,7 @@
     "easeus-mobimover": {
       "name": "EaseUS MobiMover",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10788,7 +11236,7 @@
     "easeus-mobiunlock": {
       "name": "EaseUS MobiUnlock",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10796,7 +11244,7 @@
     "easeus-mobianygo": {
       "name": "EaseUS MobiAnyGo",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10804,7 +11252,7 @@
     "easeus-ringtone": {
       "name": "EaseUS Ringtone Editor",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10812,7 +11260,7 @@
     "easeus-recexperts": {
       "name": "EaseUS RecExperts",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10820,7 +11268,7 @@
     "easeus-makemyaudio": {
       "name": "EaseUS MakeMyAudio",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10828,7 +11276,7 @@
     "easeus-voicewave": {
       "name": "EaseUS VoiceWave",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10836,7 +11284,7 @@
     "easeus-videoeditor": {
       "name": "EaseUS Video Editor",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10844,7 +11292,7 @@
     "easeus-videokit": {
       "name": "EaseUS VideFlow / VideoKit",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10852,7 +11300,7 @@
     "easeus-videodownloader": {
       "name": "EaseUS Video Downloader",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10860,7 +11308,7 @@
     "easeus-pdf": {
       "name": "EaseUS PDF Editor",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10868,7 +11316,7 @@
     "easeus-email": {
       "name": "EaseUS Email Recovery Wizard",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10876,7 +11324,7 @@
     "easeus-exchange": {
       "name": "EaseUS Exchange Recovery",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10884,7 +11332,7 @@
     "easeus-partitionrecovery": {
       "name": "EaseUS Partition Recovery",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10892,7 +11340,7 @@
     "easeus-sql": {
       "name": "EaseUS MS SQL Recovery",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10900,7 +11348,7 @@
     "easeus-lockmyfile": {
       "name": "EaseUS LockMyFile",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10908,7 +11356,7 @@
     "easeus-os2go": {
       "name": "EaseUS OS2Go",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10916,7 +11364,7 @@
     "easeus-ntfs": {
       "name": "EaseUS NTFS for Mac",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10924,7 +11372,7 @@
     "easeus-keyfinder": {
       "name": "EaseUS Key Finder",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10932,7 +11380,7 @@
     "easeus-bitwiper": {
       "name": "EaseUS BitWiper",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10940,7 +11388,7 @@
     "easeus-duplicates": {
       "name": "EaseUS DupFiles Cleaner",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10948,7 +11396,7 @@
     "easeus-driverhandy": {
       "name": "EaseUS DriverHandy",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10956,7 +11404,7 @@
     "easeus-everysync": {
       "name": "EaseUS EverySync",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10964,7 +11412,7 @@
     "easeus-chattrans": {
       "name": "EaseUS ChatTrans",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10972,7 +11420,7 @@
     "easeus-winrescuer": {
       "name": "EaseUS WinRescuer",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10980,7 +11428,7 @@
     "easeus-fixo": {
       "name": "EaseUS Fixo",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10988,7 +11436,7 @@
     "easeus-cleangenius": {
       "name": "EaseUS CleanGenius",
       "source": "https://www.easeus.com/download.htm",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -10996,7 +11444,7 @@
     "easeus-vocalremover": {
       "name": "EaseUS Vocal Remover Online",
       "source": "https://vocalremover.easeus.com/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -11004,7 +11452,7 @@
     "foldersize": {
       "name": "Folder Size (MindGems)",
       "source": "https://www.mindgems.com/products/Folder-Size/Folder-Size.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -11012,7 +11460,7 @@
     "windirstat": {
       "name": "WinDirStat",
       "source": "https://windirstat.net/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "632011602",
@@ -11196,12 +11644,12 @@
           "632011760"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "sharex": {
       "name": "ShareX",
       "source": "https://getsharex.com/downloads.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "797182619",
@@ -11271,12 +11719,12 @@
           "797182619"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "jdownloader": {
       "name": "JDownloader 2",
       "source": "https://jdownloader.org/download/index",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -11284,7 +11732,7 @@
     "powertoys": {
       "name": "Microsoft PowerToys",
       "source": "https://github.com/microsoft/PowerToys/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "807642185",
@@ -11430,12 +11878,12 @@
           "807642175"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "sublime": {
       "name": "Sublime Text",
       "source": "https://www.sublimetext.com/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "ab4f2b4c3b8f3bfbb780",
@@ -11497,12 +11945,12 @@
           "b26f7f10ec009f6b7ea0"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "brave": {
       "name": "Brave Browser",
       "source": "https://brave.com/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "788204804",
@@ -12366,12 +12814,12 @@
           "786444696"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "chromium": {
       "name": "Chromium",
       "source": "https://www.chromium.org/getting-involved/download-chromium/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -12379,7 +12827,7 @@
     "platform-tools": {
       "name": "Android SDK Platform-Tools (ADB & Fastboot)",
       "source": "https://developer.android.com/tools/releases/platform-tools",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "fa103b17f21e7ed0e10a",
@@ -12431,12 +12879,12 @@
           "fa103b17f21e7ed0e10a"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "scrcpy": {
       "name": "scrcpy",
       "source": "https://github.com/Genymobile/scrcpy/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "620992699",
@@ -12585,12 +13033,12 @@
           "620993016"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "android-flash": {
       "name": "Android Flash Tool",
       "source": "https://flash.android.com/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "not-applicable",
       "reason": "Included with the OS/toolkit, package-manager command, or online service."
@@ -12598,7 +13046,7 @@
     "google-usb-driver": {
       "name": "Google USB Driver",
       "source": "https://developer.android.com/studio/run/win-usb",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -12606,7 +13054,7 @@
     "samsung-smartswitch": {
       "name": "Samsung Smart Switch",
       "source": "https://www.samsung.com/us/apps/smart-switch/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -12614,7 +13062,7 @@
     "libimobiledevice": {
       "name": "libimobiledevice",
       "source": "https://libimobiledevice.org/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -12622,7 +13070,7 @@
     "naps2": {
       "name": "NAPS2",
       "source": "https://www.naps2.com/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "765920085",
@@ -12852,12 +13300,12 @@
           "765920783"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "cups": {
       "name": "CUPS / OpenPrinting",
       "source": "https://openprinting.github.io/cups/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -12865,7 +13313,7 @@
     "hp-printer": {
       "name": "HP Printer Drivers",
       "source": "https://support.hp.com/us-en/drivers/printers",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -12873,7 +13321,7 @@
     "brother-printer": {
       "name": "Brother Printer & Scanner Support",
       "source": "https://support.brother.com/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -12881,7 +13329,7 @@
     "epson-printer": {
       "name": "Epson Printer & Scanner Support",
       "source": "https://epson.com/Support/sl/s",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -12889,7 +13337,7 @@
     "canon-printer": {
       "name": "Canon Printer & Scanner Support",
       "source": "https://www.usa.canon.com/support",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -12897,7 +13345,7 @@
     "wifiinfoview": {
       "name": "WifiInfoView",
       "source": "https://www.nirsoft.net/utils/wifi_information_view.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "33f26ec3d978e74a7bc1",
@@ -12965,12 +13413,12 @@
           "33f26ec3d978e74a7bc1"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "wifidiagnostics": {
       "name": "WifiDiagnosticsView",
       "source": "https://www.nirsoft.net/utils/wifi_diagnostics_view.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "326561ea9068744cc5b8",
@@ -13026,12 +13474,12 @@
           "326561ea9068744cc5b8"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "wirelesswatcher": {
       "name": "Wireless Network Watcher",
       "source": "https://www.nirsoft.net/utils/wireless_network_watcher.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "6ab4da7e48d6a2a43ea2",
@@ -13109,12 +13557,12 @@
           "d7f37f8e494d24d03b62"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "currports": {
       "name": "CurrPorts",
       "source": "https://www.nirsoft.net/utils/cports.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -13122,7 +13570,7 @@
     "networklatency": {
       "name": "NetworkLatencyView",
       "source": "https://www.nirsoft.net/utils/network_latency_view.html",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -13130,7 +13578,7 @@
     "filezilla": {
       "name": "FileZilla (Client)",
       "source": "https://filezilla-project.org/download.php?show_all=1",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -13138,7 +13586,7 @@
     "termius": {
       "name": "Termius",
       "source": "https://termius.com/download/windows",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "a1d487a3cd5a3ae04594",
@@ -13194,12 +13642,12 @@
           "a1d487a3cd5a3ae04594"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "github-desktop": {
       "name": "GitHub Desktop",
       "source": "https://desktop.github.com/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "2426ccae8cb625f2c249",
@@ -13287,12 +13735,12 @@
           "15900a9cf832e783064d"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "gh": {
       "name": "GitHub CLI (gh)",
       "source": "https://cli.github.com/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "793444806",
@@ -13648,12 +14096,12 @@
           "793444946"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "nodejs": {
       "name": "Node.js LTS (includes npm)",
       "source": "https://nodejs.org/en/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "7400be9b13882f5abe24",
@@ -13721,12 +14169,12 @@
           "7400be9b13882f5abe24"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "docker-desktop": {
       "name": "Docker Desktop",
       "source": "https://www.docker.com/products/docker-desktop/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "7d9a6c8360c0c9182e05",
@@ -13794,12 +14242,12 @@
           "bd03a3fa35654d95a475"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "podman-desktop": {
       "name": "Podman Desktop",
       "source": "https://podman-desktop.io/downloads",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "765205832",
@@ -14170,19 +14618,19 @@
           "764972265"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "uv": {
       "name": "uv (Python environment manager)",
       "source": "https://docs.astral.sh/uv/getting-started/installation/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
-          "id": "788884643",
+          "id": "819508470",
           "name": "uv-aarch64-apple-darwin.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-apple-darwin.tar.gz",
-          "size": 14700626,
-          "digest": "sha256:e419bf07533bdbf48795fc793601c834dd79db57a8c49ce8e25cfe3a8639958d",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-aarch64-apple-darwin.tar.gz",
+          "size": 14648604,
+          "digest": "sha256:d905e1a64548255c3ed1235fc933e5f7d0d5b7351d2b458c715d47577fe1412c",
           "platform": "macOS",
           "architecture": "arm64",
           "redirectHosts": [
@@ -14190,11 +14638,11 @@
           ]
         },
         {
-          "id": "788884655",
+          "id": "819508480",
           "name": "uv-aarch64-pc-windows-msvc.zip",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-pc-windows-msvc.zip",
-          "size": 15841571,
-          "digest": "sha256:f223bcd3fa010174ffeeb885cc1d5334bb81388640c65baa5b8b42b47017337e",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-aarch64-pc-windows-msvc.zip",
+          "size": 16003579,
+          "digest": "sha256:7c824762c7e6b38f30b3284876b58aa891373e67b759f9b70e0dfc2b4d2e2765",
           "platform": "Windows",
           "architecture": "arm64",
           "redirectHosts": [
@@ -14202,11 +14650,11 @@
           ]
         },
         {
-          "id": "788884668",
+          "id": "819508499",
           "name": "uv-aarch64-unknown-linux-gnu.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-unknown-linux-gnu.tar.gz",
-          "size": 16275135,
-          "digest": "sha256:14590f644805a6234ffe071154340669e38137f38e60aa9629690119704107d2",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 16358414,
+          "digest": "sha256:33566e9a9736a658745e843cae59e9d749c46b370ec1a96394a1bbae4cfc64bc",
           "platform": "Linux",
           "architecture": "arm64",
           "redirectHosts": [
@@ -14214,11 +14662,11 @@
           ]
         },
         {
-          "id": "788884695",
+          "id": "819508519",
           "name": "uv-aarch64-unknown-linux-musl.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-unknown-linux-musl.tar.gz",
-          "size": 17347393,
-          "digest": "sha256:68174084fe40b6300361c5b2038066120dc62c92920c22a0f31f6fc74b066b57",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-aarch64-unknown-linux-musl.tar.gz",
+          "size": 17418431,
+          "digest": "sha256:a7045ebd5c321a7682c7e4c0eb7e091ac5ce3596967323c5e408962197f34bfd",
           "platform": "Linux",
           "architecture": "arm64",
           "redirectHosts": [
@@ -14226,11 +14674,11 @@
           ]
         },
         {
-          "id": "788884709",
+          "id": "819508550",
           "name": "uv-arm-unknown-linux-musleabihf.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-arm-unknown-linux-musleabihf.tar.gz",
-          "size": 18028659,
-          "digest": "sha256:804708f73ca25cbb63ec63fe645b7eaa84b5abf05c2035191434e4417d2cc38e",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-arm-unknown-linux-musleabihf.tar.gz",
+          "size": 18108285,
+          "digest": "sha256:ecc9b6de82f070cf3a393579b07033e3cabd083f8a25fab38093e154f5ff9cae",
           "platform": "Linux",
           "architecture": "arm",
           "redirectHosts": [
@@ -14238,11 +14686,11 @@
           ]
         },
         {
-          "id": "788884742",
+          "id": "819508566",
           "name": "uv-armv7-unknown-linux-gnueabihf.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-armv7-unknown-linux-gnueabihf.tar.gz",
-          "size": 17500925,
-          "digest": "sha256:ab7a68a76962f7403fe66418c4a005e0b17d822518f7fea9d3c1bd036e8f530f",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-armv7-unknown-linux-gnueabihf.tar.gz",
+          "size": 17572449,
+          "digest": "sha256:3fce28697e213d9b63e8132ead143d0f739549c09b6c5933e5b752cc158f7403",
           "platform": "Linux",
           "architecture": "arm",
           "redirectHosts": [
@@ -14250,11 +14698,11 @@
           ]
         },
         {
-          "id": "788884764",
+          "id": "819508588",
           "name": "uv-armv7-unknown-linux-musleabihf.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-armv7-unknown-linux-musleabihf.tar.gz",
-          "size": 17460249,
-          "digest": "sha256:f6980b09607379c9974241da2ae11bde7960010d2f9b7a21099fae67ffbad30a",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-armv7-unknown-linux-musleabihf.tar.gz",
+          "size": 17544429,
+          "digest": "sha256:029fa66e7293dcc6bcadcb3f78c6ce126a49e5c3d5824e78321450ab67a8e501",
           "platform": "Linux",
           "architecture": "arm",
           "redirectHosts": [
@@ -14262,11 +14710,11 @@
           ]
         },
         {
-          "id": "788884784",
+          "id": "819508629",
           "name": "uv-i686-pc-windows-msvc.zip",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-i686-pc-windows-msvc.zip",
-          "size": 16384844,
-          "digest": "sha256:ea400c4d77a201e300b986387d83a65b26080bd5154b90e339de73395b08ce84",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-i686-pc-windows-msvc.zip",
+          "size": 16459792,
+          "digest": "sha256:5fa7d60af5e2bbb8e6e2ebae0bea351c3613125f63a71fadf5bd599eceed8d1d",
           "platform": "Windows",
           "architecture": "x86",
           "redirectHosts": [
@@ -14274,11 +14722,11 @@
           ]
         },
         {
-          "id": "788884800",
+          "id": "819508650",
           "name": "uv-i686-unknown-linux-gnu.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-i686-unknown-linux-gnu.tar.gz",
-          "size": 18443515,
-          "digest": "sha256:621ae75ab65facd2c6eec13b73173f726a0aa1ddc8133b4047d1423a6c33e55c",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-i686-unknown-linux-gnu.tar.gz",
+          "size": 18637574,
+          "digest": "sha256:98903540af249f6f696be945d4af70505f0b6fadae83f3f63af0beeca8391c23",
           "platform": "Linux",
           "architecture": "x86",
           "redirectHosts": [
@@ -14286,11 +14734,11 @@
           ]
         },
         {
-          "id": "788884827",
+          "id": "819508660",
           "name": "uv-i686-unknown-linux-musl.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-i686-unknown-linux-musl.tar.gz",
-          "size": 17865842,
-          "digest": "sha256:f33b8e6753bc873e047fe58e48edddd42cca82d528648810031dd4b0b44c3170",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-i686-unknown-linux-musl.tar.gz",
+          "size": 17947012,
+          "digest": "sha256:8a71524fdfebfb66c40d14e5ff7ed42654d7827f3c62028f55858b32257389d9",
           "platform": "Linux",
           "architecture": "x86",
           "redirectHosts": [
@@ -14298,11 +14746,11 @@
           ]
         },
         {
-          "id": "788884848",
+          "id": "819508684",
           "name": "uv-powerpc64le-unknown-linux-gnu.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-powerpc64le-unknown-linux-gnu.tar.gz",
-          "size": 19703511,
-          "digest": "sha256:4173e6edf7630a655497969dad32cf7788f6a7b4f0d8d51b654650ea0b16ddb1",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-powerpc64le-unknown-linux-gnu.tar.gz",
+          "size": 19914419,
+          "digest": "sha256:f018f4347a357c53a867cfffa6ce8f6738cf6a3717f9f2279d9837eb37935fa1",
           "platform": "Linux",
           "architecture": "universal",
           "redirectHosts": [
@@ -14310,11 +14758,11 @@
           ]
         },
         {
-          "id": "788884883",
+          "id": "819508705",
           "name": "uv-riscv64gc-unknown-linux-gnu.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-riscv64gc-unknown-linux-gnu.tar.gz",
-          "size": 18024224,
-          "digest": "sha256:cad2291ff12d9adee6673be5c5389eecf86d2a92d8d227826fbfe66462aebe5c",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-riscv64gc-unknown-linux-gnu.tar.gz",
+          "size": 18106749,
+          "digest": "sha256:900301c8cfbd172ad3ef0e546faee7d761dd039047e13105696b0147320dba68",
           "platform": "Linux",
           "architecture": "universal",
           "redirectHosts": [
@@ -14322,11 +14770,11 @@
           ]
         },
         {
-          "id": "788884936",
+          "id": "819508725",
           "name": "uv-riscv64gc-unknown-linux-musl.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-riscv64gc-unknown-linux-musl.tar.gz",
-          "size": 17971205,
-          "digest": "sha256:1f177435625d0e56aafb565f8ffbabb18fa3cf76364f57eec4cc1d606f51df35",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-riscv64gc-unknown-linux-musl.tar.gz",
+          "size": 17917189,
+          "digest": "sha256:790f8e93727338f8c18e75a965604dbf2950d149a6d2e55428b8a267721f0f09",
           "platform": "Linux",
           "architecture": "universal",
           "redirectHosts": [
@@ -14334,11 +14782,11 @@
           ]
         },
         {
-          "id": "788884959",
+          "id": "819508751",
           "name": "uv-s390x-unknown-linux-gnu.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-s390x-unknown-linux-gnu.tar.gz",
-          "size": 19664705,
-          "digest": "sha256:175449a8d5dca11f3f964afe712c63f0db966da0ea7ecf500b6cb7913c9f1b23",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-s390x-unknown-linux-gnu.tar.gz",
+          "size": 19623083,
+          "digest": "sha256:0ce1ecdcb1abc4359ab9aae7bad3804294a681a56701735e889c0571f322a4b6",
           "platform": "Linux",
           "architecture": "universal",
           "redirectHosts": [
@@ -14346,11 +14794,11 @@
           ]
         },
         {
-          "id": "788884988",
+          "id": "819508774",
           "name": "uv-x86_64-apple-darwin.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-apple-darwin.tar.gz",
-          "size": 17489953,
-          "digest": "sha256:153e03197588204c04fc4c81cc4bafbfa4280222a385e4ee36a87aeec0ae63b4",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-apple-darwin.tar.gz",
+          "size": 17673278,
+          "digest": "sha256:ed4e96c5b2c69dc1d3f0866ad5e3b659eeb6bd3e0f2dcf60b7c7d8fa39e77e72",
           "platform": "macOS",
           "architecture": "x64",
           "redirectHosts": [
@@ -14358,11 +14806,11 @@
           ]
         },
         {
-          "id": "788885003",
+          "id": "819508799",
           "name": "uv-x86_64-pc-windows-msvc.zip",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-pc-windows-msvc.zip",
-          "size": 15641577,
-          "digest": "sha256:297b3881fe1adfb922becc2c1613202abb41dc83ea5ff43d472aa087ca1f8683",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-pc-windows-msvc.zip",
+          "size": 15723714,
+          "digest": "sha256:12c4aa5774d2924cbc8b9b7a6b351951f9dfc5d7f11995742ed558434114bd1d",
           "platform": "Windows",
           "architecture": "x64",
           "redirectHosts": [
@@ -14370,11 +14818,11 @@
           ]
         },
         {
-          "id": "788885027",
+          "id": "819508815",
           "name": "uv-x86_64-unknown-linux-gnu.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-unknown-linux-gnu.tar.gz",
-          "size": 17113138,
-          "digest": "sha256:bf65ac1a0af10f92c522d91ac096c7c0a39657647b155577e7836c2cbbb4526c",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 17324785,
+          "digest": "sha256:0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee",
           "platform": "Linux",
           "architecture": "x64",
           "redirectHosts": [
@@ -14382,11 +14830,11 @@
           ]
         },
         {
-          "id": "788885050",
+          "id": "819508840",
           "name": "uv-x86_64-unknown-linux-musl.tar.gz",
-          "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-unknown-linux-musl.tar.gz",
-          "size": 18964884,
-          "digest": "sha256:5597970380083a340b7983af05a84824b4db1c62b7059c796935b7fd6dc95fd2",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-unknown-linux-musl.tar.gz",
+          "size": 18933118,
+          "digest": "sha256:0161ae6528adaf5e9d4520bdbe8d55f88de35a3ee6e1ec2db6da9b0358e859f1",
           "platform": "Linux",
           "architecture": "x64",
           "redirectHosts": [
@@ -14401,55 +14849,55 @@
         "Linux",
         "macOS"
       ],
-      "version": "0.13.10",
+      "version": "0.13.12",
       "status": "ready",
       "provider": "github",
       "recommended": {
         "Windows/x64": [
-          "788885003"
+          "819508799"
         ],
         "Windows/x86": [
-          "788884784"
+          "819508629"
         ],
         "Windows/arm64": [
-          "788884655"
+          "819508480"
         ],
         "Windows/universal": [],
         "Windows/All": [
-          "788884655",
-          "788884784",
-          "788885003"
+          "819508480",
+          "819508629",
+          "819508799"
         ],
         "Linux/x64": [
-          "788885027"
+          "819508815"
         ],
         "Linux/x86": [
-          "788884800"
+          "819508650"
         ],
         "Linux/arm64": [
-          "788884668"
+          "819508499"
         ],
         "Linux/universal": [
-          "788884848"
+          "819508684"
         ],
         "Linux/All": [
-          "788884848",
-          "788884668",
-          "788884709",
-          "788884800",
-          "788885027"
+          "819508684",
+          "819508499",
+          "819508550",
+          "819508650",
+          "819508815"
         ],
         "macOS/x64": [
-          "788884988"
+          "819508774"
         ],
         "macOS/x86": [],
         "macOS/arm64": [
-          "788884643"
+          "819508470"
         ],
         "macOS/universal": [],
         "macOS/All": [
-          "788884643",
-          "788884988"
+          "819508470",
+          "819508774"
         ],
         "Boot ISO/x64": [],
         "Boot ISO/x86": [],
@@ -14457,41 +14905,41 @@
         "Boot ISO/universal": [],
         "Boot ISO/All": [],
         "All/x64": [
-          "788884988",
-          "788885003",
-          "788885027"
+          "819508774",
+          "819508799",
+          "819508815"
         ],
         "All/x86": [
-          "788884784",
-          "788884800"
+          "819508629",
+          "819508650"
         ],
         "All/arm64": [
-          "788884643",
-          "788884655",
-          "788884668"
+          "819508470",
+          "819508480",
+          "819508499"
         ],
         "All/universal": [
-          "788884848"
+          "819508684"
         ],
         "All/All": [
-          "788884848",
-          "788884643",
-          "788884655",
-          "788884668",
-          "788884709",
-          "788884784",
-          "788884800",
-          "788884988",
-          "788885003",
-          "788885027"
+          "819508684",
+          "819508470",
+          "819508480",
+          "819508499",
+          "819508550",
+          "819508629",
+          "819508650",
+          "819508774",
+          "819508799",
+          "819508815"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "dbeaver": {
       "name": "DBeaver Community",
       "source": "https://dbeaver.io/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "812071720",
@@ -14711,12 +15159,12 @@
           "812068836"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "windows-terminal": {
       "name": "Windows Terminal",
       "source": "https://github.com/microsoft/terminal/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "732546742",
@@ -14852,12 +15300,12 @@
           "732547238"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "restic": {
       "name": "Restic",
       "source": "https://github.com/restic/restic/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "767549688",
@@ -15263,12 +15711,12 @@
           "767539617"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "kopia": {
       "name": "Kopia",
       "source": "https://github.com/kopia/kopia/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "448730919",
@@ -15778,12 +16226,12 @@
           "448730977"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "duplicati": {
       "name": "Duplicati",
       "source": "https://github.com/duplicati/duplicati/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "814075253",
@@ -16419,12 +16867,12 @@
           "814061784"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "rclone": {
       "name": "rclone",
       "source": "https://github.com/rclone/rclone/releases",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "717742238",
@@ -17084,12 +17532,12 @@
           "717776474"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "airvpn": {
       "name": "AirVPN (Eddie client)",
       "source": "https://airvpn.org/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -17097,7 +17545,7 @@
     "expressvpn": {
       "name": "ExpressVPN",
       "source": "https://www.expressvpn.com/vpn-download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -17105,7 +17553,7 @@
     "vpn-unlimited": {
       "name": "VPN Unlimited",
       "source": "https://www.vpnunlimited.com/downloads",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -17113,7 +17561,7 @@
     "fastestvpn": {
       "name": "FastestVPN",
       "source": "https://fastestvpn.com/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -17121,7 +17569,7 @@
     "bitwarden": {
       "name": "Bitwarden",
       "source": "https://bitwarden.com/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "05942ea8e7bb4cfc511d",
@@ -17235,12 +17683,12 @@
           "338e0a086372678673f6"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "lastpass": {
       "name": "LastPass",
       "source": "https://lastpass.com/misc_download2.php?lang=en_US",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -17248,7 +17696,7 @@
     "localwp": {
       "name": "Local (LocalWP)",
       "source": "https://localwp.com/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "865f68f7a031b2357a2f",
@@ -17304,12 +17752,12 @@
           "865f68f7a031b2357a2f"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "wordpress-studio": {
       "name": "WordPress Studio",
       "source": "https://developer.wordpress.com/studio/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -17317,7 +17765,7 @@
     "ddev": {
       "name": "DDEV",
       "source": "https://docs.ddev.com/en/stable/users/install/ddev-installation/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "773196399",
@@ -17597,12 +18045,12 @@
           "773196231"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "wp-cli": {
       "name": "WP-CLI",
       "source": "https://make.wordpress.org/cli/handbook/guides/installing/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -17610,7 +18058,7 @@
     "composer": {
       "name": "Composer",
       "source": "https://getcomposer.org/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [],
       "status": "manual",
       "reason": "Publisher selection required: no reviewed automatic resolver for this edition."
@@ -17618,7 +18066,7 @@
     "freecad": {
       "name": "FreeCAD",
       "source": "https://www.freecad.org/downloads",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "a9f0efafa1fa2b74f6c0",
@@ -17672,12 +18120,12 @@
           "a9f0efafa1fa2b74f6c0"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "prusaslicer": {
       "name": "PrusaSlicer",
       "source": "https://www.prusa3d.com/page/prusaslicer_424/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "702021700",
@@ -17788,12 +18236,12 @@
           "702021700"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "kicad": {
       "name": "KiCad",
       "source": "https://www.kicad.org/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "0758a73f6de8cb807619",
@@ -17865,12 +18313,12 @@
           "0758a73f6de8cb807619"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "arduino-ide": {
       "name": "Arduino IDE",
       "source": "https://www.arduino.cc/en/software",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "739999147",
@@ -18044,37 +18492,37 @@
           "739998280"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "blender": {
       "name": "Blender",
       "source": "https://www.blender.org/download/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "c69916ac1dee9bf64647",
           "name": "blender-5.3.0-windows-x64.msi",
-          "url": "https://mirrors.iu13.net/blender/release/Blender5.3/blender-5.3.0-windows-x64.msi",
+          "url": "https://plug-mirror.rcac.purdue.edu/blender/release/Blender5.3/blender-5.3.0-windows-x64.msi",
           "digest": "sha256:3ff4ec8a488be1148aa2bdb2cb229be21b8050e75931da617934cac254dd726c",
           "size": 0,
           "platform": "Windows",
           "architecture": "x64",
           "redirectHosts": [
-            "mirror.clarkson.edu",
-            "mirrors.iu13.net"
+            "mirror.fcix.net",
+            "plug-mirror.rcac.purdue.edu"
           ]
         },
         {
           "id": "0e1512bda822d40f59ed",
           "name": "blender-5.3.0-windows-arm64.msi",
-          "url": "https://mirror.clarkson.edu/blender/release/Blender5.3/blender-5.3.0-windows-arm64.msi",
+          "url": "https://mirror.fcix.net/blender/release/Blender5.3/blender-5.3.0-windows-arm64.msi",
           "digest": "sha256:82bf9c0057e288c44d066c201abe2ea1278d1ebe5df6cfd54571fca14dba27de",
           "size": 0,
           "platform": "Windows",
           "architecture": "arm64",
           "redirectHosts": [
-            "mirror.clarkson.edu",
-            "mirrors.iu13.net"
+            "mirror.fcix.net",
+            "plug-mirror.rcac.purdue.edu"
           ]
         }
       ],
@@ -18123,12 +18571,12 @@
           "c69916ac1dee9bf64647"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "inkscape": {
       "name": "Inkscape",
       "source": "https://inkscape.org/release/",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "329521514f3e162e66b8",
@@ -18162,16 +18610,56 @@
         }
       ],
       "version": "1.4.4",
-      "lastSuccess": "2026-12-01T05:32:48.449776+00:00",
-      "status": "error",
+      "metadataSource": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Inkscape/Inkscape/1.4.4/Inkscape.Inkscape.installer.yaml",
+      "status": "ready",
       "provider": "winget",
-      "error": "HTTP Error 429: Too Many Requests",
-      "reason": "Publisher lookup failed; use the publisher window until refreshed."
+      "recommended": {
+        "Windows/x64": [
+          "329521514f3e162e66b8"
+        ],
+        "Windows/x86": [],
+        "Windows/arm64": [
+          "064f444b629dea1b7469"
+        ],
+        "Windows/universal": [],
+        "Windows/All": [
+          "064f444b629dea1b7469",
+          "329521514f3e162e66b8"
+        ],
+        "Linux/x64": [],
+        "Linux/x86": [],
+        "Linux/arm64": [],
+        "Linux/universal": [],
+        "Linux/All": [],
+        "macOS/x64": [],
+        "macOS/x86": [],
+        "macOS/arm64": [],
+        "macOS/universal": [],
+        "macOS/All": [],
+        "Boot ISO/x64": [],
+        "Boot ISO/x86": [],
+        "Boot ISO/arm64": [],
+        "Boot ISO/universal": [],
+        "Boot ISO/All": [],
+        "All/x64": [
+          "329521514f3e162e66b8"
+        ],
+        "All/x86": [],
+        "All/arm64": [
+          "064f444b629dea1b7469"
+        ],
+        "All/universal": [],
+        "All/All": [
+          "064f444b629dea1b7469",
+          "329521514f3e162e66b8"
+        ]
+      },
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     },
     "ollama": {
       "name": "Ollama",
       "source": "https://ollama.com/download",
-      "checkedAt": "2026-12-01T17:29:27.517380+00:00",
+      "checkedAt": "2026-12-02T05:31:40.292954+00:00",
       "assets": [
         {
           "id": "802048563",
@@ -18334,69 +18822,100 @@
           "802048743"
         ]
       },
-      "lastSuccess": "2026-12-01T17:29:27.517380+00:00"
+      "lastSuccess": "2026-12-02T05:31:40.292954+00:00"
     }
   },
   "changes": [
     {
       "tool": "winaero",
       "name": "Winaero Tweaker",
-      "kind": "source-error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "kind": "updated",
+      "version": "1.65.0.0",
+      "previous": "1.65.0.0"
     },
     {
       "tool": "shutup",
       "name": "O&O ShutUp10++",
-      "kind": "source-error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "kind": "updated",
+      "version": "3.7.1143",
+      "previous": "3.7.1143"
     },
     {
       "tool": "appbuster",
       "name": "O&O AppBuster",
-      "kind": "source-error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "kind": "updated",
+      "version": "3.1.1029",
+      "previous": "3.1.1029"
     },
     {
       "tool": "geek",
       "name": "Geek Uninstaller",
-      "kind": "source-error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "kind": "updated",
+      "version": "1.6.0.200",
+      "previous": "1.6.0.200"
     },
     {
       "tool": "ntlite",
       "name": "NTLite",
-      "kind": "source-error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "kind": "updated",
+      "version": "2026.11.13137",
+      "previous": "2026.11.13137"
     },
     {
       "tool": "cdm",
       "name": "CrystalDiskMark",
-      "kind": "source-error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "kind": "updated",
+      "version": "9.0.3",
+      "previous": "9.0.3"
     },
     {
       "tool": "smartmontools",
       "name": "smartmontools",
-      "kind": "source-error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "kind": "updated",
+      "version": "7.5",
+      "previous": "7.5"
     },
     {
       "tool": "coretemp",
       "name": "Core Temp",
-      "kind": "source-error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "kind": "updated",
+      "version": "1.21.0",
+      "previous": "1.21.0"
+    },
+    {
+      "tool": "chrome",
+      "name": "Google Chrome installer",
+      "kind": "updated",
+      "version": "158.0.8127.108",
+      "previous": "158.0.8127.89"
     },
     {
       "tool": "edge",
       "name": "Microsoft Edge installer",
-      "kind": "source-error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "kind": "updated",
+      "version": "156.0.4314.58",
+      "previous": "156.0.4314.58"
+    },
+    {
+      "tool": "notepad",
+      "name": "Notepad++",
+      "kind": "updated",
+      "version": "v8.9.9.1",
+      "previous": "v8.9.9.1"
     },
     {
       "tool": "wiztree",
       "name": "WizTree",
-      "kind": "source-error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "kind": "updated",
+      "version": "4.34",
+      "previous": "4.34"
+    },
+    {
+      "tool": "uv",
+      "name": "uv (Python environment manager)",
+      "kind": "updated",
+      "version": "0.13.12",
+      "previous": "0.13.10"
     },
     {
       "tool": "blender",
@@ -18408,8 +18927,9 @@
     {
       "tool": "inkscape",
       "name": "Inkscape",
-      "kind": "source-error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "kind": "updated",
+      "version": "1.4.4",
+      "previous": "1.4.4"
     }
   ]
 }
